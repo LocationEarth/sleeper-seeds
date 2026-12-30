@@ -5,7 +5,7 @@ princicples:
 - you are the only one that ever stores your data / no login / no code other then html/javascript
 - your data will always be useable in further versions/add-ons - no need to reenter anything ever
 
-many new add on soon, like:
+many new add ons soon, like:
 - availability of shows/movies on streaming services
 - new shows of the day/week
 
